@@ -18,12 +18,12 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "sass": "^1.108.2",
+    "sass": "^1.109.0",
     "@typescript/native": "npm:typescript@^7.0.2"
   },
   "allowScripts": {
