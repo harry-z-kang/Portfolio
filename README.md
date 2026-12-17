@@ -15,11 +15,18 @@ npm run build
 npm start
 ```
 
-`typecheck` runs native TypeScript 7 through the `@typescript/native` npm alias.
+`typecheck` runs native TypeScript 7 through the `typescript-native` npm alias.
 The `typescript` alias supplies Microsoft's TypeScript 6 compatibility API for
 ESLint and Next.js tooling. The build runs the TypeScript 7 check before Next.js.
 This follows Microsoft's recommended side-by-side setup:
 https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/#running-side-by-side-with-typescript-6.0
+
+The compiler alias is separate from `typescript-eslint`'s optional
+`@typescript/native` peer, which expects an experimental compiler API.
+
+When updating dependencies with `npm-check-updates`, use `--peer` so framework
+requirements are respected. For example, Next.js 16.5.2 requires Sass 1.x, so
+Sass 2.x must wait until Next.js supports it. The `upkgs` helper uses this option.
 
 Next.js uses its default Turbopack bundler for development and production builds.
 The `yew` branch contains the Rust/WebAssembly version and its Trunk/Vercel setup.
