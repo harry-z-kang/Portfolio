@@ -28,5 +28,10 @@ When updating dependencies with `npm-check-updates`, use `--peer` so framework
 requirements are respected. For example, Next.js 16.5.2 requires Sass 1.x, so
 Sass 2.x must wait until Next.js supports it. The `upkgs` helper uses this option.
 
+ESLint stays on 9.x to match the lint plugins bundled with Next.js. `upkgs`
+excludes ESLint from automatic major upgrades; `npm update` still installs
+available updates within the declared 9.x range. Peer dependency checks remain
+enabled for installation and updates.
+
 Next.js uses its default Turbopack bundler for development and production builds.
 The `yew` branch contains the Rust/WebAssembly version and its Trunk/Vercel setup.

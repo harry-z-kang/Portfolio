@@ -20,7 +20,7 @@
   "devDependencies": {
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
-    "eslint": "^10.17.0",
+    "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "sass": "^1.109.0",
