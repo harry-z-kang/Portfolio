@@ -15,9 +15,12 @@ npm run build
 npm start
 ```
 
-`typecheck` runs native TypeScript 7 through the `typescript-native` npm alias.
-The `typescript` alias supplies Microsoft's TypeScript 6 compatibility API for
-ESLint and Next.js tooling. The build runs the TypeScript 7 check before Next.js.
+Use `npm run typecheck` to run native TypeScript 7. The script calls the
+`typescript-native` compiler directly because a clean install can link
+`tsc` to TypeScript 6. Check the version with `npm run typecheck -- --version`.
+
+The `typescript` alias provides TypeScript 6 for ESLint and Next.js.
+The build runs the TypeScript 7 check before Next.js runs its own check.
 This follows Microsoft's recommended side-by-side setup:
 https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/#running-side-by-side-with-typescript-6.0
 

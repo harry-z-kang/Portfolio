@@ -6,7 +6,7 @@
     "build": "npm run typecheck && next build",
     "start": "next start",
     "lint": "eslint . --max-warnings=0",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "node ./node_modules/typescript-native/bin/tsc --noEmit"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
@@ -24,7 +24,7 @@
     "eslint-config-next": "^16.5.3",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "sass": "^1.109.0",
-    "typescript-native": "npm:typescript@^7.0.2"
+    "typescript-native": "npm:typescript@^7.1.2"
   },
   "allowScripts": {
     "@parcel/watcher@2.6.0": true,
