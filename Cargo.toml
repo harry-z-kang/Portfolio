@@ -7,9 +7,9 @@ edition = "2024"
 gloo = { version = "0.13.0", default-features = false, features = ["utils", "timers"] }
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = "1.0.157"
-web-sys = { version = "0.3.107", features = ["Navigator", "Clipboard", "HtmlElement"] }
-wasm-bindgen = "0.2.130"
-wasm-bindgen-futures = "0.4.80"
+web-sys = { version = "0.3.108", features = ["Navigator", "Clipboard", "HtmlElement"] }
+wasm-bindgen = "0.2.131"
+wasm-bindgen-futures = "0.4.81"
 yew = { version = "0.23.0", features = ["csr"] }
 yew-router = "0.20.0"
 yew_icons = { version = "0.11.0", features = ["bootstrap", "simple_icons"] }
